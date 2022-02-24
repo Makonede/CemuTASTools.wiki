@@ -1,5 +1,4 @@
-# Messages
-For communication between the CemuTASTools GUI and the tool DLLs injected in Cemu, a named duplex pipe is used (`\\.\pipe\CemuTASTools`). The GUI program is the pipe server, while the tool DLLs are clients. The pipe uses message mode. This page documents the types of messages sent.
+For communication between the CemuTASTools GUI and the tool DLLs injected in Cemu, a duplex named pipe is used (`\\.\pipe\CemuTASTools`). The GUI program is the pipe server, while the tool DLLs are clients. The pipe uses message mode. This page documents the types of messages sent.
 
 # `i`/`input` messages
 `i` messages, also known as `input` messages, are messages sent by the GUI to the TASInput DLL. They instruct the virtual controller state to be updated. Its syntax is as follows:
