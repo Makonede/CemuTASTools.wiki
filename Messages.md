@@ -58,3 +58,16 @@ m<mode><fname>
 
 ## `fname`/`filename`
 `fname`, also known as `filename`, is the full path and file name to save the TAS movie under if the `mode` is `0` or `1`, or of the movie to play back if it is `2`.
+
+# `s`/`savestate` messages
+`s` messages, also known as `savestate` messages, are messages sent by the GUI to the savestate DLL. They instruct a savestate to be saved, loaded, or deleted. Its syntax is as follows:
+
+```
+s<mode><slot>
+```
+
+## `mode`
+`mode` is the type of `s` message being sent. It is `0` to save a savestate, `1` to load a savestate, or `2` to delete a savestate.
+
+## `slot`
+`slot` is a number between `0` and `9` representing the savestate slot to operate on. It is `0`-based, so a `slot` value of `0` would be slot `1` and a value of `9` is slot `10`.
